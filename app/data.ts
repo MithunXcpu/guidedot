@@ -1,0 +1,457 @@
+export interface DemoDot {
+  id: string;
+  x: number; // percentage position
+  y: number; // percentage position
+  order: number;
+  targetName: string;
+  talkTrack: string;
+  expectedOutcome: string;
+  nextStep: string;
+}
+
+export interface DemoFlow {
+  id: string;
+  name: string;
+  product: string;
+  description: string;
+  persona: string;
+  steps: number;
+  dots: DemoDot[];
+  lastEdited: string;
+  status: "active" | "draft" | "archived";
+}
+
+export interface EnablementDoc {
+  id: string;
+  title: string;
+  type: "talk-track" | "objection-handling" | "battle-card" | "release-notes" | "playbook";
+  dateUploaded: string;
+  flowsGenerated: number;
+  size: string;
+}
+
+export const sampleFlows: DemoFlow[] = [
+  {
+    id: "flow-1",
+    name: "Enterprise Onboarding",
+    product: "SaaS Dashboard",
+    description: "Walk enterprise prospects through the full onboarding experience, highlighting SSO setup, team management, and initial configuration.",
+    persona: "IT Director",
+    steps: 8,
+    dots: [
+      {
+        id: "dot-1-1",
+        x: 12,
+        y: 8,
+        order: 1,
+        targetName: "Dashboard Overview",
+        talkTrack: "Start with the main dashboard. Emphasize the real-time metrics and customizable widgets that update every 30 seconds.",
+        expectedOutcome: "Prospect sees the value of centralized visibility",
+        nextStep: "Click on Team Management",
+      },
+      {
+        id: "dot-1-2",
+        x: 5,
+        y: 25,
+        order: 2,
+        targetName: "Team Management",
+        talkTrack: "Show how easy it is to invite team members. Mention SCIM provisioning for enterprises with 500+ users.",
+        expectedOutcome: "Prospect understands scalability",
+        nextStep: "Navigate to SSO Settings",
+      },
+      {
+        id: "dot-1-3",
+        x: 5,
+        y: 40,
+        order: 3,
+        targetName: "SSO Configuration",
+        talkTrack: "Highlight one-click SSO setup with Okta, Azure AD, and Google Workspace. No engineering effort required.",
+        expectedOutcome: "IT Director sees reduced implementation time",
+        nextStep: "Show Role-Based Access",
+      },
+      {
+        id: "dot-1-4",
+        x: 5,
+        y: 55,
+        order: 4,
+        targetName: "Role-Based Access Control",
+        talkTrack: "Demonstrate granular permissions. Show how admins can restrict access by team, project, or data sensitivity level.",
+        expectedOutcome: "Security and compliance concerns addressed",
+        nextStep: "Open Audit Log",
+      },
+      {
+        id: "dot-1-5",
+        x: 75,
+        y: 15,
+        order: 5,
+        targetName: "Audit Log",
+        talkTrack: "Every action is logged with timestamps and user attribution. Exportable for compliance audits.",
+        expectedOutcome: "Compliance team sign-off becomes easier",
+        nextStep: "Show Integration Marketplace",
+      },
+      {
+        id: "dot-1-6",
+        x: 5,
+        y: 70,
+        order: 6,
+        targetName: "Integration Marketplace",
+        talkTrack: "200+ pre-built integrations. Highlight Slack, Jira, and Salesforce as most popular for enterprise.",
+        expectedOutcome: "Prospect sees it fits their existing stack",
+        nextStep: "Open Onboarding Wizard",
+      },
+      {
+        id: "dot-1-7",
+        x: 50,
+        y: 50,
+        order: 7,
+        targetName: "Onboarding Wizard",
+        talkTrack: "Guided setup takes less than 15 minutes. Show the progress tracker and estimated time remaining.",
+        expectedOutcome: "Time-to-value is clear and compelling",
+        nextStep: "End with Success Metrics",
+      },
+      {
+        id: "dot-1-8",
+        x: 80,
+        y: 80,
+        order: 8,
+        targetName: "Success Metrics Dashboard",
+        talkTrack: "Close with ROI projections based on their team size. Show the adoption tracker that CSMs use post-sale.",
+        expectedOutcome: "Clear business case for procurement",
+        nextStep: "End of flow",
+      },
+    ],
+    lastEdited: "2025-01-28",
+    status: "active",
+  },
+  {
+    id: "flow-2",
+    name: "Security Compliance Demo",
+    product: "Security Platform",
+    description: "Demonstrate audit capabilities, compliance frameworks, and real-time threat detection for security-focused buyers.",
+    persona: "CISO",
+    steps: 6,
+    dots: [
+      {
+        id: "dot-2-1",
+        x: 15,
+        y: 10,
+        order: 1,
+        targetName: "Compliance Dashboard",
+        talkTrack: "Open with the compliance overview. Show SOC2, HIPAA, and GDPR frameworks all tracked in one place.",
+        expectedOutcome: "CISO sees comprehensive coverage",
+        nextStep: "Drill into SOC2 controls",
+      },
+      {
+        id: "dot-2-2",
+        x: 40,
+        y: 30,
+        order: 2,
+        targetName: "SOC2 Control Mapping",
+        talkTrack: "Each control is mapped to your actual infrastructure. Show the automated evidence collection.",
+        expectedOutcome: "Audit prep time reduction is clear",
+        nextStep: "Show real-time alerts",
+      },
+      {
+        id: "dot-2-3",
+        x: 70,
+        y: 20,
+        order: 3,
+        targetName: "Real-Time Threat Alerts",
+        talkTrack: "Demonstrate the alert pipeline. Show how threats are detected, classified, and routed in under 30 seconds.",
+        expectedOutcome: "Response time improvement quantified",
+        nextStep: "Open vulnerability scanner",
+      },
+      {
+        id: "dot-2-4",
+        x: 30,
+        y: 60,
+        order: 4,
+        targetName: "Vulnerability Scanner",
+        talkTrack: "Continuous scanning across all environments. Show the severity scoring and remediation guidance.",
+        expectedOutcome: "Proactive security posture demonstrated",
+        nextStep: "Show audit report generator",
+      },
+      {
+        id: "dot-2-5",
+        x: 60,
+        y: 70,
+        order: 5,
+        targetName: "Audit Report Generator",
+        talkTrack: "One-click audit reports for any framework. Show how this replaces weeks of manual evidence gathering.",
+        expectedOutcome: "Time and cost savings quantified",
+        nextStep: "Close with pricing",
+      },
+      {
+        id: "dot-2-6",
+        x: 85,
+        y: 85,
+        order: 6,
+        targetName: "Pricing Calculator",
+        talkTrack: "Show transparent pricing based on their infrastructure size. No hidden fees.",
+        expectedOutcome: "Budget conversation started",
+        nextStep: "End of flow",
+      },
+    ],
+    lastEdited: "2025-01-25",
+    status: "active",
+  },
+  {
+    id: "flow-3",
+    name: "API Integration Walkthrough",
+    product: "Developer Portal",
+    description: "Guide technical evaluators through the API documentation, SDKs, and integration patterns.",
+    persona: "Engineering Lead",
+    steps: 5,
+    dots: [
+      {
+        id: "dot-3-1",
+        x: 10,
+        y: 15,
+        order: 1,
+        targetName: "API Documentation",
+        talkTrack: "Start with the interactive API docs. Show that every endpoint is testable right from the browser.",
+        expectedOutcome: "Developer experience quality is clear",
+        nextStep: "Show SDK options",
+      },
+      {
+        id: "dot-3-2",
+        x: 25,
+        y: 40,
+        order: 2,
+        targetName: "SDK Library",
+        talkTrack: "SDKs for Python, Node, Go, Java, and Ruby. All open-source with 10K+ GitHub stars.",
+        expectedOutcome: "Language support covers their stack",
+        nextStep: "Run a live API call",
+      },
+      {
+        id: "dot-3-3",
+        x: 55,
+        y: 35,
+        order: 3,
+        targetName: "Live API Playground",
+        talkTrack: "Execute a real API call right now. Show the response time and data structure.",
+        expectedOutcome: "Technical credibility established",
+        nextStep: "Show webhook setup",
+      },
+      {
+        id: "dot-3-4",
+        x: 70,
+        y: 55,
+        order: 4,
+        targetName: "Webhook Configuration",
+        talkTrack: "Event-driven architecture with configurable webhooks. Show the retry logic and delivery guarantees.",
+        expectedOutcome: "Reliability concerns addressed",
+        nextStep: "Show rate limits and SLA",
+      },
+      {
+        id: "dot-3-5",
+        x: 45,
+        y: 75,
+        order: 5,
+        targetName: "SLA & Rate Limits",
+        talkTrack: "99.99% uptime SLA with 10K requests/second rate limit on enterprise. Show the status page.",
+        expectedOutcome: "Enterprise-grade reliability confirmed",
+        nextStep: "End of flow",
+      },
+    ],
+    lastEdited: "2025-01-22",
+    status: "active",
+  },
+  {
+    id: "flow-4",
+    name: "Executive Dashboard Tour",
+    product: "Analytics Platform",
+    description: "High-level walkthrough of executive dashboards, KPI tracking, and strategic insights for C-suite buyers.",
+    persona: "VP of Operations",
+    steps: 7,
+    dots: [
+      {
+        id: "dot-4-1",
+        x: 50,
+        y: 8,
+        order: 1,
+        targetName: "Executive Summary",
+        talkTrack: "The single-pane view every exec needs. Revenue, pipeline, and operational health at a glance.",
+        expectedOutcome: "Immediate value recognition",
+        nextStep: "Show revenue metrics",
+      },
+      {
+        id: "dot-4-2",
+        x: 20,
+        y: 30,
+        order: 2,
+        targetName: "Revenue Dashboard",
+        talkTrack: "Real-time revenue tracking with forecast accuracy. Show the trend line and variance analysis.",
+        expectedOutcome: "Financial visibility demonstrated",
+        nextStep: "Show pipeline view",
+      },
+      {
+        id: "dot-4-3",
+        x: 65,
+        y: 30,
+        order: 3,
+        targetName: "Pipeline Analytics",
+        talkTrack: "Pipeline health scored by stage, velocity, and conversion. Show the deal risk indicators.",
+        expectedOutcome: "Predictive value understood",
+        nextStep: "Show team performance",
+      },
+      {
+        id: "dot-4-4",
+        x: 20,
+        y: 55,
+        order: 4,
+        targetName: "Team Performance",
+        talkTrack: "Individual and team metrics without micromanagement. Show the coaching recommendations.",
+        expectedOutcome: "Management tool value clear",
+        nextStep: "Show custom reports",
+      },
+      {
+        id: "dot-4-5",
+        x: 65,
+        y: 55,
+        order: 5,
+        targetName: "Custom Report Builder",
+        talkTrack: "Drag-and-drop report builder. Show how they can create board-ready reports in 5 minutes.",
+        expectedOutcome: "Reporting pain point solved",
+        nextStep: "Show mobile view",
+      },
+      {
+        id: "dot-4-6",
+        x: 85,
+        y: 40,
+        order: 6,
+        targetName: "Mobile Dashboard",
+        talkTrack: "Full functionality on mobile. Show push notifications for KPI threshold alerts.",
+        expectedOutcome: "Always-on access demonstrated",
+        nextStep: "Show AI insights",
+      },
+      {
+        id: "dot-4-7",
+        x: 50,
+        y: 80,
+        order: 7,
+        targetName: "AI-Powered Insights",
+        talkTrack: "AI surfaces anomalies and opportunities automatically. Show a recent insight that saved a client 20% in churn.",
+        expectedOutcome: "AI differentiation established",
+        nextStep: "End of flow",
+      },
+    ],
+    lastEdited: "2025-01-20",
+    status: "active",
+  },
+  {
+    id: "flow-5",
+    name: "Billing & Usage Demo",
+    product: "Finance Module",
+    description: "Walk finance personas through billing configuration, usage tracking, and cost optimization features.",
+    persona: "CFO / Finance Director",
+    steps: 4,
+    dots: [
+      {
+        id: "dot-5-1",
+        x: 15,
+        y: 20,
+        order: 1,
+        targetName: "Billing Overview",
+        talkTrack: "Centralized billing across all products and teams. Show the invoice history and payment methods.",
+        expectedOutcome: "Financial control demonstrated",
+        nextStep: "Show usage analytics",
+      },
+      {
+        id: "dot-5-2",
+        x: 50,
+        y: 35,
+        order: 2,
+        targetName: "Usage Analytics",
+        talkTrack: "Granular usage tracking by team, project, and feature. Show the cost allocation dashboard.",
+        expectedOutcome: "Cost visibility established",
+        nextStep: "Show budget alerts",
+      },
+      {
+        id: "dot-5-3",
+        x: 75,
+        y: 50,
+        order: 3,
+        targetName: "Budget Alerts & Limits",
+        talkTrack: "Set spending limits and get alerts before they are hit. Show how this prevented a surprise bill for another client.",
+        expectedOutcome: "Cost control concerns addressed",
+        nextStep: "Show cost optimization",
+      },
+      {
+        id: "dot-5-4",
+        x: 40,
+        y: 75,
+        order: 4,
+        targetName: "Cost Optimization Engine",
+        talkTrack: "AI-powered recommendations to reduce waste. Show the average 23% cost reduction clients achieve.",
+        expectedOutcome: "ROI case solidified",
+        nextStep: "End of flow",
+      },
+    ],
+    lastEdited: "2025-01-18",
+    status: "draft",
+  },
+];
+
+export const sampleEnablementDocs: EnablementDoc[] = [
+  {
+    id: "doc-1",
+    title: "Q1 Talk Track \u2014 Enterprise",
+    type: "talk-track",
+    dateUploaded: "2025-01-15",
+    flowsGenerated: 3,
+    size: "2.4 MB",
+  },
+  {
+    id: "doc-2",
+    title: "Objection Handling Guide",
+    type: "objection-handling",
+    dateUploaded: "2025-01-10",
+    flowsGenerated: 5,
+    size: "1.8 MB",
+  },
+  {
+    id: "doc-3",
+    title: "Competitive Battle Card \u2014 vs Competitor",
+    type: "battle-card",
+    dateUploaded: "2025-01-08",
+    flowsGenerated: 2,
+    size: "890 KB",
+  },
+  {
+    id: "doc-4",
+    title: "Feature Release Notes \u2014 v4.2",
+    type: "release-notes",
+    dateUploaded: "2025-01-05",
+    flowsGenerated: 4,
+    size: "1.2 MB",
+  },
+  {
+    id: "doc-5",
+    title: "Enterprise Discovery Playbook",
+    type: "playbook",
+    dateUploaded: "2024-12-20",
+    flowsGenerated: 6,
+    size: "3.1 MB",
+  },
+  {
+    id: "doc-6",
+    title: "Security & Compliance Messaging",
+    type: "talk-track",
+    dateUploaded: "2024-12-15",
+    flowsGenerated: 2,
+    size: "1.5 MB",
+  },
+];
+
+export const docTypeBadge: Record<EnablementDoc["type"], { label: string; color: string }> = {
+  "talk-track": { label: "Talk Track", color: "bg-violet-500/20 text-violet-400" },
+  "objection-handling": { label: "Objections", color: "bg-warning/20 text-warning" },
+  "battle-card": { label: "Battle Card", color: "bg-info/20 text-info" },
+  "release-notes": { label: "Release Notes", color: "bg-success/20 text-success" },
+  "playbook": { label: "Playbook", color: "bg-violet-400/20 text-violet-400" },
+};
+
+export function generateId(): string {
+  return `id-${Date.now()}-${Math.random().toString(36).substring(2, 9)}`;
+}
