@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# GuideDot
 
-## Getting Started
+AI-powered demo overlay tool for Solutions Engineers. Generates invisible pulsing guide dots that overlay on live product demos, showing SEs exactly where to click and what to say.
 
-First, run the development server:
+**Tagline**: "Never Miss a Click in a Live Demo"
 
+## SE Workflow
+
+### Pre-Demo
+1. Upload enablement docs (talk tracks, battle cards, objection handling guides) in the Enablement Hub
+2. AI auto-generates demo flows with positioned dots and talk tracks
+3. Select a flow from My Flows matching the prospect's persona (IT Director, CISO, Engineering Lead, VP Ops, CFO)
+4. Preview the flow in the Builder to customize steps
+
+### Demo
+1. Activate GuideDot overlay on your live product
+2. Pulsing blue dots appear only for you (invisible to the prospect)
+3. Click each numbered dot to see:
+   - What UI element to click
+   - What to say (talk track)
+   - Expected outcome
+   - Next step
+4. Follow the guided flow — every click, word, and transition is scripted
+
+### Post-Demo
+1. Review flow completion metrics
+2. Adjust flows based on prospect reactions
+3. Share flows with the SE team for consistency across demos
+
+## Features
+- AI-generated demo flows from enablement documents
+- Pulsing overlay dots with step-by-step guidance
+- Per-persona flows (IT Director, CISO, CFO, etc.)
+- Enablement document hub (talk tracks, battle cards, playbooks)
+- Flow builder for customizing demo sequences
+- Stats dashboard (flows, steps, docs tracked)
+
+## Tech Stack
+Next.js 16 | React 19 | TypeScript | Tailwind CSS 4 | Framer Motion | Lucide React
+
+## Setup
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
