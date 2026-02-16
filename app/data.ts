@@ -445,11 +445,11 @@ export const sampleEnablementDocs: EnablementDoc[] = [
 ];
 
 export const docTypeBadge: Record<EnablementDoc["type"], { label: string; color: string }> = {
-  "talk-track": { label: "Talk Track", color: "bg-violet-500/20 text-violet-400" },
+  "talk-track": { label: "Talk Track", color: "bg-sky-500/20 text-sky-400" },
   "objection-handling": { label: "Objections", color: "bg-warning/20 text-warning" },
   "battle-card": { label: "Battle Card", color: "bg-info/20 text-info" },
   "release-notes": { label: "Release Notes", color: "bg-success/20 text-success" },
-  "playbook": { label: "Playbook", color: "bg-violet-400/20 text-violet-400" },
+  "playbook": { label: "Playbook", color: "bg-sky-400/20 text-sky-400" },
 };
 
 export function generateId(): string {

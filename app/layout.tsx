@@ -1,15 +1,10 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Inter } from "next/font/google";
 import Link from "next/link";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const inter = Inter({
+  variable: "--font-inter",
   subsets: ["latin"],
 });
 
@@ -25,8 +20,8 @@ function Header() {
       <div className="mx-auto max-w-7xl px-6 py-4 flex items-center justify-between">
         <Link href="/" className="flex items-center gap-2.5 group">
           <div className="relative w-8 h-8 flex items-center justify-center">
-            <div className="absolute inset-0 rounded-full bg-violet-500/20 group-hover:bg-violet-500/30 transition-colors" />
-            <div className="w-3.5 h-3.5 rounded-full bg-violet-500 animate-pulse-dot" />
+            <div className="absolute inset-0 rounded-full bg-sky-500/20 group-hover:bg-sky-500/30 transition-colors" />
+            <div className="w-3.5 h-3.5 rounded-full bg-sky-500 animate-pulse-dot" />
           </div>
           <span className="text-lg font-semibold text-text-primary tracking-tight">
             GuideDot
@@ -58,7 +53,7 @@ function Footer() {
     <footer className="border-t border-border-default bg-bg-surface/50">
       <div className="mx-auto max-w-7xl px-6 py-8 flex items-center justify-between">
         <div className="flex items-center gap-2">
-          <div className="w-2.5 h-2.5 rounded-full bg-violet-500" />
+          <div className="w-2.5 h-2.5 rounded-full bg-sky-500" />
           <span className="text-sm text-text-tertiary">GuideDot</span>
         </div>
         <p className="text-sm text-text-tertiary">
@@ -67,7 +62,7 @@ function Footer() {
             href="https://github.com/MithunXcpu"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-violet-400 hover:text-violet-500 transition-colors"
+            className="text-sky-400 hover:text-sky-500 transition-colors"
           >
             Mithun
           </a>
@@ -85,7 +80,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${inter.variable} antialiased`}
       >
         <Header />
         <main className="pt-20 min-h-screen">{children}</main>

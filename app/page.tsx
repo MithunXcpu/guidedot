@@ -49,7 +49,7 @@ const howItWorks = [
       "Import talk tracks, battle cards, objection handling guides, and playbooks.",
     icon: (
       <svg
-        className="w-7 h-7 text-violet-400"
+        className="w-7 h-7 text-sky-400"
         fill="none"
         viewBox="0 0 24 24"
         stroke="currentColor"
@@ -70,7 +70,7 @@ const howItWorks = [
       "GuideDot reads your content and creates step-by-step flows with positioned dots and talk tracks.",
     icon: (
       <svg
-        className="w-7 h-7 text-violet-400"
+        className="w-7 h-7 text-sky-400"
         fill="none"
         viewBox="0 0 24 24"
         stroke="currentColor"
@@ -91,7 +91,7 @@ const howItWorks = [
       "Invisible pulsing dots appear on top of your live product. Only the SE can see them.",
     icon: (
       <svg
-        className="w-7 h-7 text-violet-400"
+        className="w-7 h-7 text-sky-400"
         fill="none"
         viewBox="0 0 24 24"
         stroke="currentColor"
@@ -112,7 +112,7 @@ const howItWorks = [
       "Every click, every talk track, every transition is guided. No missed steps, no rambling.",
     icon: (
       <svg
-        className="w-7 h-7 text-violet-400"
+        className="w-7 h-7 text-sky-400"
         fill="none"
         viewBox="0 0 24 24"
         stroke="currentColor"
@@ -144,12 +144,12 @@ export default function Home() {
       {/* ── Hero ─────────────────────────────── */}
       <section className="relative px-6 pt-20 pb-28 overflow-hidden">
         {/* Background glow */}
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] rounded-full bg-violet-900/30 blur-[120px] pointer-events-none" />
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] rounded-full bg-sky-900/30 blur-[120px] pointer-events-none" />
 
         <div className="relative mx-auto max-w-4xl text-center animate-fade-in-up">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-violet-500/30 bg-violet-500/10 mb-8">
-            <span className="w-2 h-2 rounded-full bg-violet-500 animate-pulse-dot" />
-            <span className="text-sm text-violet-400 font-medium">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-sky-500/30 bg-sky-500/10 mb-8">
+            <span className="w-2 h-2 rounded-full bg-sky-500 animate-pulse-dot" />
+            <span className="text-sm text-sky-400 font-medium">
               AI-Powered Demo Overlay for Sales Engineers
             </span>
           </div>
@@ -164,10 +164,10 @@ export default function Home() {
           </p>
 
           <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
-            <button className="px-8 py-3.5 rounded-xl bg-violet-600 hover:bg-violet-500 text-white font-semibold transition-all duration-200 shadow-lg shadow-violet-600/25 hover:shadow-violet-500/40">
+            <button className="px-8 py-3.5 rounded-xl bg-sky-600 hover:bg-sky-500 text-white font-semibold transition-all duration-200 shadow-lg shadow-sky-600/25 hover:shadow-sky-500/40">
               Start Building Flows
             </button>
-            <button className="px-8 py-3.5 rounded-xl border border-border-default hover:border-violet-500/50 text-text-secondary hover:text-text-primary font-semibold transition-all duration-200">
+            <button className="px-8 py-3.5 rounded-xl border border-border-default hover:border-sky-500/50 text-text-secondary hover:text-text-primary font-semibold transition-all duration-200">
               Watch Demo
             </button>
           </div>
@@ -182,7 +182,7 @@ export default function Home() {
               {
                 label: "Total Flows",
                 value: stats.totalFlows,
-                accent: "text-violet-400",
+                accent: "text-sky-400",
               },
               {
                 label: "Active Flows",
@@ -192,7 +192,7 @@ export default function Home() {
               {
                 label: "Demo Steps Built",
                 value: stats.totalSteps,
-                accent: "text-violet-400",
+                accent: "text-sky-400",
               },
               {
                 label: "Enablement Docs",
@@ -263,7 +263,7 @@ export default function Home() {
                   </div>
 
                   {/* Persona badge */}
-                  <span className="inline-block px-2.5 py-0.5 rounded-full text-xs font-medium bg-violet-500/15 text-violet-400 mb-3">
+                  <span className="inline-block px-2.5 py-0.5 rounded-full text-xs font-medium bg-sky-500/15 text-sky-400 mb-3">
                     {flow.persona}
                   </span>
 
@@ -295,10 +295,10 @@ export default function Home() {
                         {flow.dots.map((dot) => (
                           <div
                             key={dot.id}
-                            className="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-violet-500/10 border border-violet-500/20"
+                            className="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-sky-500/10 border border-sky-500/20"
                           >
-                            <span className="w-2 h-2 rounded-full bg-violet-500" />
-                            <span className="text-xs text-violet-400">
+                            <span className="w-2 h-2 rounded-full bg-sky-500" />
+                            <span className="text-xs text-sky-400">
                               {dot.order}. {dot.targetName}
                             </span>
                           </div>
@@ -367,9 +367,9 @@ export default function Home() {
                   }}
                 >
                   {/* Outer glow */}
-                  <span className="absolute inset-0 -m-2 rounded-full bg-violet-500/20 animate-pulse-dot" />
+                  <span className="absolute inset-0 -m-2 rounded-full bg-sky-500/20 animate-pulse-dot" />
                   {/* Dot */}
-                  <span className="relative block w-4 h-4 rounded-full bg-violet-500 dot-glow border-2 border-violet-400 transition-transform group-hover:scale-125">
+                  <span className="relative block w-4 h-4 rounded-full bg-sky-500 dot-glow border-2 border-sky-400 transition-transform group-hover:scale-125">
                     <span className="absolute inset-0 flex items-center justify-center text-[8px] font-bold text-white leading-none">
                       {dot.order}
                     </span>
@@ -386,7 +386,7 @@ export default function Home() {
                       }}
                     >
                       <div className="flex items-center gap-2 mb-2">
-                        <span className="w-5 h-5 rounded-full bg-violet-500 flex items-center justify-center text-[10px] font-bold text-white">
+                        <span className="w-5 h-5 rounded-full bg-sky-500 flex items-center justify-center text-[10px] font-bold text-white">
                           {dot.order}
                         </span>
                         <span className="text-sm font-semibold text-text-primary">
@@ -400,7 +400,7 @@ export default function Home() {
                         <span className="text-text-tertiary">
                           {dot.expectedOutcome}
                         </span>
-                        <span className="text-violet-400 font-medium">
+                        <span className="text-sky-400 font-medium">
                           {dot.nextStep}
                         </span>
                       </div>
@@ -413,7 +413,7 @@ export default function Home() {
             {/* Legend */}
             <div className="mt-4 flex items-center justify-center gap-6 text-xs text-text-tertiary">
               <span className="flex items-center gap-1.5">
-                <span className="w-2.5 h-2.5 rounded-full bg-violet-500 animate-pulse-dot" />
+                <span className="w-2.5 h-2.5 rounded-full bg-sky-500 animate-pulse-dot" />
                 Guided Dot
               </span>
               <span>{previewFlow.dots.length} dots in this flow</span>
@@ -467,7 +467,7 @@ export default function Home() {
 
                   <div className="flex items-center gap-2 pt-3 border-t border-border-subtle">
                     <svg
-                      className="w-4 h-4 text-violet-400"
+                      className="w-4 h-4 text-sky-400"
                       fill="none"
                       viewBox="0 0 24 24"
                       stroke="currentColor"
@@ -479,7 +479,7 @@ export default function Home() {
                         d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09z"
                       />
                     </svg>
-                    <span className="text-sm text-violet-400 font-medium">
+                    <span className="text-sm text-sky-400 font-medium">
                       {doc.flowsGenerated} flows generated
                     </span>
                   </div>
@@ -511,12 +511,12 @@ export default function Home() {
                 )}
 
                 {/* Icon container */}
-                <div className="mx-auto w-20 h-20 rounded-2xl bg-violet-500/10 border border-violet-500/20 flex items-center justify-center mb-5 group-hover:bg-violet-500/20 transition-colors">
+                <div className="mx-auto w-20 h-20 rounded-2xl bg-sky-500/10 border border-sky-500/20 flex items-center justify-center mb-5 group-hover:bg-sky-500/20 transition-colors">
                   {item.icon}
                 </div>
 
                 {/* Step number */}
-                <span className="inline-block text-xs font-bold text-violet-400 bg-violet-500/10 px-2.5 py-0.5 rounded-full mb-3">
+                <span className="inline-block text-xs font-bold text-sky-400 bg-sky-500/10 px-2.5 py-0.5 rounded-full mb-3">
                   Step {item.step}
                 </span>
 
@@ -535,7 +535,7 @@ export default function Home() {
       {/* ── Bottom CTA ───────────────────────── */}
       <section className="px-6 pb-24">
         <div className="mx-auto max-w-3xl glass rounded-2xl p-12 text-center relative overflow-hidden">
-          <div className="absolute top-0 right-0 w-64 h-64 rounded-full bg-violet-900/20 blur-[80px] pointer-events-none" />
+          <div className="absolute top-0 right-0 w-64 h-64 rounded-full bg-sky-900/20 blur-[80px] pointer-events-none" />
           <div className="relative">
             <h2 className="text-3xl font-bold text-text-primary mb-4">
               Ready to transform your demos?
@@ -544,10 +544,34 @@ export default function Home() {
               Stop winging it. Start guiding every click, every word, every
               transition with AI-powered precision.
             </p>
-            <button className="px-8 py-3.5 rounded-xl bg-violet-600 hover:bg-violet-500 text-white font-semibold transition-all duration-200 shadow-lg shadow-violet-600/25 hover:shadow-violet-500/40">
+            <button className="px-8 py-3.5 rounded-xl bg-sky-600 hover:bg-sky-500 text-white font-semibold transition-all duration-200 shadow-lg shadow-sky-600/25 hover:shadow-sky-500/40">
               Get Started Free
             </button>
           </div>
+        </div>
+      </section>
+
+      {/* Get in Touch */}
+      <section className="mx-auto max-w-7xl px-6 py-16">
+        <div className="glass rounded-2xl p-8 max-w-2xl mx-auto">
+          <h2 className="text-2xl font-bold text-text-primary mb-2 text-center">Get in Touch</h2>
+          <p className="text-text-secondary text-center mb-8">Have a question or want to work together?</p>
+          <form action="https://formspree.io/f/xnjbjvng" method="POST" className="space-y-4">
+            <input type="hidden" name="_subject" value="New message from GuideDot" />
+            <div>
+              <label htmlFor="name" className="block text-sm font-medium text-text-secondary mb-1">Name</label>
+              <input type="text" name="name" id="name" required className="w-full px-4 py-2.5 bg-bg-primary border border-border-default rounded-lg text-text-primary placeholder-text-tertiary focus:outline-none focus:border-sky-500 transition-colors" placeholder="Your name" />
+            </div>
+            <div>
+              <label htmlFor="email" className="block text-sm font-medium text-text-secondary mb-1">Email</label>
+              <input type="email" name="email" id="email" required className="w-full px-4 py-2.5 bg-bg-primary border border-border-default rounded-lg text-text-primary placeholder-text-tertiary focus:outline-none focus:border-sky-500 transition-colors" placeholder="you@example.com" />
+            </div>
+            <div>
+              <label htmlFor="message" className="block text-sm font-medium text-text-secondary mb-1">Message</label>
+              <textarea name="message" id="message" required rows={4} className="w-full px-4 py-2.5 bg-bg-primary border border-border-default rounded-lg text-text-primary placeholder-text-tertiary focus:outline-none focus:border-sky-500 transition-colors resize-none" placeholder="Your message..." />
+            </div>
+            <button type="submit" className="w-full px-6 py-3 bg-sky-500 hover:bg-sky-600 rounded-lg text-white font-semibold transition-colors">Send Message</button>
+          </form>
         </div>
       </section>
     </div>
